@@ -7,15 +7,12 @@ let package = Package(
         .iOS(.v13)
     ],
     products: [
-        .library(
-            name: "FSPagerView",
-            targets: ["FSPagerView"]
-        )
+        .library(name: "FSPagerView", targets: ["FSPagerView"])
     ],
     targets: [
         .target(
             name: "FSPagerView",
-            path: "Sources/FSPagerView"
+            path: "Sources"
         )
     ]
 )
